@@ -1,4 +1,4 @@
-## Overzicht van onze servers:
+## Overzicht van onze servers
 ### Minecraft
 - RMCServers • Greenfield: Greenfield.RMCServers.nl | Whitelist: Ja | Versie: Release 1.12.2 (Spigot)
 - RMCServers • Guncraft: Guncraft.nl | Whitelist: Ja | Versie: Release 1.12.2 (CatServer)
@@ -17,7 +17,7 @@
 ### Hytale
 - RMCServers • Hytale: Hytale.RMCServers.nl | Whitelist: Nee | Wachtwoord: 2018
 
-## Activiteiten in onze community & informatie over onze servers:
+## Activiteiten in onze community & informatie over onze servers
 ### Roleplay
 Op dit moment is onze server genaamd Infected actief. Helaas staan we geen nieuwe spelers meer toe, aangezien deze server zijn einde nadert. Wees niet getreurd, want we zijn druk bezig met het voorbereiden van een andere server, genaamd Greenfield. Greenfield is volgens velen onze leukste server. Mocht je geïnteresseerd zijn in deze server en meer informatie erover willen weten, dan kun je onze leden om hun ervaringen vragen.<br>
 - *Infected is een volledige roleplay-server. Het verhaal speelt zich af in een apocalyptisch scenario.*<br>
