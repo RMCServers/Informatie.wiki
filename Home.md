@@ -1,1 +1,3 @@
-Welcome to the Informatie wiki!
+# Informatie over onze community
+RMC (volledige naam: RMCServers) is een community die zich vooral bezighoudt met roleplay in Minecraft en al 10 jaar lang bestaat. In deze 10 jaar zijn er servers gekomen en gegaan, maar we hebben de beste overgehouden!<br><br>
+We zijn erg geïnspireerd door [DusDavidGames](<https://www.youtube.com/channel/UCB8b8H_V6NMz8KdPtbdEq7g>) en dit zul je ook merken als je in onze servers speelt.
