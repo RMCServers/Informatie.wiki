@@ -31,13 +31,15 @@ Er wordt van je verwacht dat je kunt omgaan met roleplay. Dit zal bijvoorbeeld p
 Wie is de Mol is te vinden op onze server genaamd Minigames. Wij leven voor een groot deel nog de spelregels van [GamingmetReve](<https://www.youtube.com/channel/UCCj5BVsbevXOD6_GuQmG8Xw>) na, maar we hebben uiteraard ook een aantal game mechanics die je niet op andere servers terugziet.
 ### Weerwolven van Wakkerdam
 <https://nl.wikipedia.org/wiki/Weerwolven_van_Wakkerdam>
-### Robin's Minecraft Indev Server
-Dit is een multiplayer-server op een Minecraft-versie die origineel geen multiplayer ondersteunt. Waarschijnlijk ben je snel klaar met spelen, maar de ervaring is leuk.
+### Town
+Town is een server waarop je kunt afspreken met andere spelers om samen een activiteit te gaan doen, zoals het spelen van een kaartspel of het bekijken van een film. Ook bevindt de winkel van RMCServers zich in deze server.
 ### Minigames (niet te verwarren met onze server met dezelfde naam)
 - [Ghost Squadron](<https://www.youtube.com/watch?v=I7HofiB687E>) — Een minigame die is ontwikkeld door [SethBling](<https://www.youtube.com/channel/UC8aG3LDTDwNR1UQhSn9uVrw>) en is bijgewerkt om te werken op Minecraft-versie 1.18.2 door Robin.
 - [Phasmophobia in Minecraft](<https://www.neomccreations.com/maps/phasmophobia>) — Een recreatie van het spel genaamd [Phasmophobia](<https://store.steampowered.com/app/739630/Phasmophobia/>), gemaakt door [NeoMc](<https://www.neomccreations.com/about>).
 - [Crossfire](<https://www.technicpack.net/modpack/crossfiremc-modpack-rmc-edit.1966921>) — Een recreatie van [Half-Life](<https://store.steampowered.com/app/70/HalfLife/>): Deathmatch, gemaakt door [Noxturnix](<https://www.technicpack.net/profile/7946785>).<br>
 *Crossfire is een FFA PvP game mode met verschillende wapens die in de gehele arena spawnen.*
+### Robin's Minecraft Indev Server
+Dit is een multiplayer-server op een Minecraft-versie die origineel geen multiplayer ondersteunt. Waarschijnlijk ben je snel klaar met spelen, maar de ervaring is leuk.
 ### ~KitPvP~ *(in de maak)*
 Een vechtspel met kits en speciale begaafdheden.
 ### Evenementen
