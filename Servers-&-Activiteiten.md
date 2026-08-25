@@ -26,7 +26,8 @@ Op dit moment is onze server genaamd Infected actief. Helaas staan we geen nieuw
 Guncraft is een modded semi-roleplay-server. Deze server is gebaseerd op de serie genaamd [CityCraft](<https://www.youtube.com/playlist?list=PLmXFK4bicGNMWTUeNGyF2qOA3u9gIZIwo>), van het YouTube-kanaal [CobbleClub](<https://www.youtube.com/channel/UCh1niALgqp1cxCXnW1il9Sg>). De server is door de jaren heen verder ontwikkeld en is uiteindelijk een nieuwe game geworden!<br>
 Guncraft is een server waar je met een groep overleeft in een stad. Er zijn meerdere groepen in de stad, die uiteraard allemaal hun eigen doel(en) en grondgebied(en) hebben. Daarbij zijn er in de server ook extra wapens (d.m.v. mods), vandaar de naam. Ook is er de overheid. De overheid probeert de orde in de stad te handhaven.<br>
 De stad wordt gegenereerd, dus het is een oneindige wereld om in te spelen. Er zitten geweren in de server waar je jezelf mee kunt verdedigen of waar je mee kunt aanvallen. Ook zijn er natuurlijk andere groepen, waarmee je bevriend kunt worden ...of niet. Er zijn een heel aantal game mechanics aangepast, zodat je een unieke ervaring beleeft.<br>
-Er wordt van je verwacht dat je kunt omgaan met roleplay. Dit zal bijvoorbeeld plaatsvinden wanneer je iemand van een andere groep tegen het lijf loopt ...of iemand van de overheid...
+Er wordt van je verwacht dat je kunt omgaan met roleplay. Dit zal bijvoorbeeld plaatsvinden wanneer je iemand van een andere groep tegen het lijf loopt ...of iemand van de overheid...<br>
+<br>Meer informatie met betrekking tot Guncraft is te vinden op [Guncraft/Informatie](https://github.com/Guncraft/Informatie).
 ### Wie is de Mol
 Wie is de Mol is te vinden op onze server genaamd Minigames. Wij leven voor een groot deel nog de spelregels van [GamingmetReve](<https://www.youtube.com/channel/UCCj5BVsbevXOD6_GuQmG8Xw>) na, maar we hebben uiteraard ook een aantal game mechanics die je niet op andere servers terugziet.
 ### Weerwolven van Wakkerdam
