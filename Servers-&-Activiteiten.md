@@ -14,6 +14,7 @@
 - Noxturnix / RMCServers • Crossfire [Map 1]: CrossfireMC-Map1.RMCServers.nl | Whitelist: Nee | Versie: Release 1.12.2 (Forge)
 - Noxturnix / RMCServers • Crossfire [Map 2]: CrossfireMC-Map2.RMCServers.nl | Whitelist: Nee | Versie: Release 1.12.2 (Forge)
 - RMCServers • Town: RMCServers.nl | Whitelist: Ja | Versie: Release 1.18.2 (Paper)
+- RMCServers • Manticore (Pre-Public): Manticore.RMCServers.nl | Whitelist: N.V.T. | Versie: Release 1.7.10 (Cauldron)
 ### Hytale
 - RMCServers • Hytale: Hytale.RMCServers.nl | Whitelist: Nee | Wachtwoord: 2018
 
@@ -42,7 +43,10 @@ Town is een server waarop je kunt afspreken met andere spelers om samen een acti
 ### Robin's Minecraft Indev Server
 Dit is een multiplayer-server op een Minecraft-versie die origineel geen multiplayer ondersteunt. Waarschijnlijk ben je snel klaar met spelen, maar de ervaring is leuk.
 ### ~KitPvP~ *(in de maak)*
-Een vechtspel met kits en speciale begaafdheden.
+Een FFA vechtspel met kits en speciale begaafdheden.
+### ~Manticore~ *(nog niet beschikbaar als game mode)*
+Een vechtspel met vuurwapens en explosieven.<br>
+<br>*Alle maps waar wij gebruik van maken, zijn te zien in [de teaser van evenement #3](https://www.youtube.com/watch?v=I0N-gii9Jhw).*
 ### Evenementen
 Soms organiseren we evenementen, waarbij je soms iets kunt winnen. Deze evenementen vereisen relatief veel voorbereiding en vinden helaas dus zelden plaats, maar ze zijn wel altijd leuk!
 ### Lobby
